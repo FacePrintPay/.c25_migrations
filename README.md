@@ -1,1 +1,9 @@
 # .c25_migrations
+
+- find_20260517_183052.json
+- hist_depth_20260517_182936.log.json
+- vercel.json
+- .aios/blueprint.md
+- .aios/manifest.json
+- prompts/aios_core.md
+- scripts/aios_bootstrap.sh
